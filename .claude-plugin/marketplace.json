@@ -1,0 +1,10 @@
+{
+  "name": "my-marketplace",
+  "description": "Mein Plugin-Marketplace",
+  "plugins": [
+    {
+      "name": "max-skills",
+      "source": "./plugins/max-skills"
+    }
+  ]
+}

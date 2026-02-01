@@ -1,10 +1,38 @@
 {
-  "name": "my-marketplace",
-  "description": "Mein Plugin-Marketplace",
+  "name": "max-marketplace",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Max Baur",
+    "email": "m@b.com",
+    "url": "https://github.com/baurmax1998"
+  },
+  "description": "Claude Code plugin marketplace featuring my Plugins",
+  "homepage": "https://github.com/baurmax1998/max_skills",
+  "repository": "https://github.com/baurmax1998/max_skills",
+  "license": "MIT",
   "plugins": [
     {
-      "name": "max-skills",
-      "source": "./plugins/max-skills"
+      "name": "hello-world-plugin",
+      "version": "1.0.0",
+      "description": "hallo welt beispiel",
+      "author": {
+        "name": "Max Baur",
+        "email": "m@b.com"
+      },
+      "keywords": [
+        "productivity"
+      ],
+      "homepage": "https://github.com/baurmax1998/max_skills",
+      "repository": "https://github.com/baurmax1998/max_skills",
+      "license": "MIT",
+      "source": "./hello-world-plugin/.claude-plugin"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Productivity",
+      "description": "Prompt engineering and workflow optimization",
+      "plugins": ["production-agents-suite"]
     }
   ]
 }

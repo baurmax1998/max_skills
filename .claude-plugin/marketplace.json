@@ -12,20 +12,9 @@
   "license": "MIT",
   "plugins": [
     {
-      "name": "hello-world-plugin",
-      "version": "1.0.0",
-      "description": "hallo welt beispiel",
-      "author": {
-        "name": "Max Baur",
-        "email": "m@b.com"
-      },
-      "keywords": [
-        "productivity"
-      ],
-      "homepage": "https://github.com/baurmax1998/max_skills",
-      "repository": "https://github.com/baurmax1998/max_skills",
-      "license": "MIT",
-      "source": "./hello-world-plugin/.claude-plugin"
+      "name": "hello",
+      "source": "./plugins/hello",
+      "description": "Adds a /hello skill for quick hellos"
     }
   ],
   "categories": [
